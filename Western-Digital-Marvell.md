@@ -1,0 +1,5 @@
+Western Digital Marvell is a drive architecture family introduced in 2006 when WD began using controllers manufactured by Marvell for their drives, in contrast to their earlier drives that used in-house controllers developed internally (WD70Cxx series). This architecture continues to be used up to the latest drives being produced today.
+
+Early transitional Marvell drives used a firmware architecture similar to the earlier WDC MCU drives, with the same System Area (SA) structure and module format. However by 2007 the new *ROYL* architecture was finalised, a new SA design specific to the Marvell architecture. As such *Marvell* and *ROYL* are often used as synonyms for the same drive architecture, though technically some pre-ROYL drives with Marvell controllers exist.
+
+Standard WD Marvell drives allow unsecured Vendor Unique Command access up to and including current production models being sold today. Security features restricting these commands may exist for more niece self-encrypting and enterprise drive models however, but for standard consumer drive models nothing appears to restrict their access and use.
