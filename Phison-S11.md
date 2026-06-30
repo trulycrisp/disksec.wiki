@@ -43,7 +43,7 @@ Zotac | TD400
 
 # Checks
 
-DiskSec performs the following checks for Phison drives:
+DiskSec performs the following checks for Phison S11 drives:
 
 ## System Info
 
