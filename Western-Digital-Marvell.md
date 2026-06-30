@@ -6,7 +6,7 @@ Standard consumer WD Marvell drives allow unsecured VUC access, up to and includ
 
 # Checks
 
-Disksec performs the following checks for WD Marvell drives, listed below:
+DiskSec performs the following checks for WD Marvell drives:
 
 ## Native Information
 
