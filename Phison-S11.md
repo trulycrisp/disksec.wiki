@@ -1,9 +1,19 @@
-The Phison S11 or PS3111 is a SATA SSD controller first introduced in 2016 with continued production today, intended largely as a successor to the S9/PS3109 controller. This controller is common in budget SATA SSDs and can be found in drives with many varying model names and branding, a non-exhaustive list of drive models known to use the S11 controller is included below:
+The Phison S11 or PS3111 is a SATA SSD controller first introduced in 2016 with production continuing today, intended largely as a successor to the S9/PS3109 controller. This controller is common in budget SATA SSDs and can be found in drives with many varying model names and branding.
+
+The S11 controller has known security issues, including unrestricted access to sensitive Vendor Unique Commands (VUCs), and inadequate firmware signature verification. These vulnerabilities are further detailed [here](https://trulycrisp.github.io/drivefirmware/phison_s11).
+
+# Drive Models
+
+The controller used can sometimes vary even between drives with the same model designation, as vendors can change controllers throughout a drive model's production, as such external branding or model designation alone cannot definitively identify a drive as having an S11 controller. None the less, a non-exhaustive list of drive models known to use the Phison S11 is included below.
 
 Vendor | Model
 ---|---
+Apacer | AS340
 Addlink | S22
-Gigabyte | SSD
+Corsair | Force LE200
+Gigabyte | GP-GSTFS31
+Goodram | CX300
+Goodram | CX400
 Inland | Professional
 KingMax | SMV
 Kingston | A400
@@ -21,8 +31,36 @@ PNY | Elite
 Seagate | BarraCuda Q1
 Silicon Power | A58
 Silicon Power | Bolt B75 Pro
-Team | GX1
-Team | L3 EVO
+Silicon Power | S55
+Team Group | CX2
+Team Group | GX1
+Team Group | L3 EVO
+Team Group | Vulcan Z
+Transcend | SSD220S
 Toshiba | TR200
 Verbatim | Vi550
 Zotac | TD400
+
+# Checks
+
+DiskSec performs the following checks for Phison drives:
+
+## System Info
+
+This check executes the VUC operation *system info*, which returns general information about the drive such as the firmware version and physical flash geometry.
+
+## VUC Unlock
+
+If a drive is configured to restrict access to sensitive VUCs, this check attempts an authentication handshake to unlock access to those commands, using any of the five possible unlock keys a drive can have configured. This check is required to succeed for all following checks to be attempted.
+
+## Read Info Block
+
+This check attempts VUC operation *read info block*, which reads a set of persistent configuration data from the drive, containing details such as the model name and serial number.
+
+## Read Firmware
+
+This check attempts VUC operation *verify flash* to read the drive's firmware header, outputting the load address and size of each firmware section.
+
+## Read Memory
+
+This check attempts to read memory directly from controller RAM. It does this by reading from memory address `0x5C0E0000`, a fixed address where an xtensa exception vector should always be located. It then parses the returned data, validates that it is a valid xtensa exception vector, and outputs success if so.
