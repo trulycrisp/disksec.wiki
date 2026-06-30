@@ -1,4 +1,4 @@
-Seagate F3 is a hard drive architecture first introduced in 2007, designed to unify their ATA and SCSI drives into a single platform. By 2010 F3 had completely replaced the older ST-10 architecture in Seagate SATA hard drive production, and continues to be used in their latest drives being produced today.
+Seagate F3 is a hard drive architecture first introduced in 2007, designed to unify their ATA and SCSI drives into a single platform. By 2010 F3 had completely replaced the older ST-10 architecture in Seagate SATA hard drive production, it continues to be used in their latest drives being produced today.
 
 In 2014 Seagate began introducing security features restricting Vendor Unique Command (VUC) access for their Self-Encrypting Drive (SED) models, requiring an unlock handshake before sensitive commands are accessible.
 
@@ -8,7 +8,7 @@ DiskSec performs the following checks on Seagate F3 drives:
 
 ## Firmware Information
 
-This check executes a VUC returning the firmware package version and build timestamp. This check should always succeed, even for drive models with restricted VUC access.
+This check executes a VUC returning the firmware package version and build time. This check should always succeed, even for drive models with restricted VUC access.
 
 ## Read System Area
 
