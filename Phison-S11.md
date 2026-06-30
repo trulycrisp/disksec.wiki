@@ -1,4 +1,4 @@
-The Phison S11 or PS3111 is a SATA SSD controller first introduced in 2016 with production continuing today, intended largely as a successor to the S9/PS3109 controller. This controller is common in budget SATA SSDs and can be found in drives with many varying model names and branding.
+The Phison S11 or PS3111 is a SATA SSD controller first introduced in 2016 with production continuing today, intended largely as a successor to the S9/PS3109 controller. This controller is common in budget SATA SSDs and can be found in drives with many varying brandings and model names.
 
 The S11 controller has known security issues, including unrestricted access to sensitive Vendor Unique Commands (VUCs), and inadequate firmware signature verification. These vulnerabilities are further detailed [here](https://trulycrisp.github.io/drivefirmware/phison_s11).
 
@@ -7,9 +7,9 @@ The S11 controller has known security issues, including unrestricted access to s
 The controller used can sometimes vary even between drives with the same model designation, as vendors can change controllers throughout a drive model's production, as such external branding or model designation alone cannot definitively identify a drive as having an S11 controller. None the less, a non-exhaustive list of drive models known to use the Phison S11 is included below.
 
 Vendor | Model
----|---
-Apacer | AS340
+-- | --
 Addlink | S22
+Apacer | AS340
 Corsair | Force LE200
 Gigabyte | GP-GSTFS31
 Goodram | CX300
@@ -36,8 +36,8 @@ Team Group | CX2
 Team Group | GX1
 Team Group | L3 EVO
 Team Group | Vulcan Z
-Transcend | SSD220S
 Toshiba | TR200
+Transcend | SSD220S
 Verbatim | Vi550
 Zotac | TD400
 
