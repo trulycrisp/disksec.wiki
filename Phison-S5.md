@@ -13,6 +13,7 @@ Crucial | V4
 Corsair | Nova
 Corsair | Nova 2
 MyDigitalSSD | Bullet Proof
+Silicon Power | Extreme E25
 
 # Checks
 
