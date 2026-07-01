@@ -1,4 +1,4 @@
-The Phison S8 or PS3108 is a SATA SSD controller first introduced in 2012, with production ending by approximately 2017. The S8 was a high-performance controller for its era, generally used in higher-end premium drives.
+The Phison S8 or PS3108 is a SATA SSD controller first introduced in 2012, with production ending by approximately 2017. The S8 was largely intended as a successor to Phison's earlier S5 controller. The S8 was a high-performance controller for its era, generally used in higher-end premium drives.
 
 The S8 controller is believed to have the same security vulnerabilities as the later S11, detailed [here](https://trulycrisp.github.io/drivefirmware/phison_s11).
 
