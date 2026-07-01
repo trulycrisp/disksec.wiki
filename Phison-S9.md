@@ -4,7 +4,7 @@ The S9 controller is believed to have the same security vulnerabilities as the l
 
 # Drive Models
 
-The controller used can sometimes vary even between drives with the same model designation, as vendors can change controllers throughout a drive model's production; as such, external branding or model designation alone cannot definitively identify a drive as having an S11 controller. Nonetheless, a non-exhaustive list of drive models known to use the Phison S9 is included below.
+The controller used can sometimes vary even between drives with the same model designation, as vendors can change controllers throughout a drive model's production; as such, external branding or model designation alone cannot definitively identify a drive as having a specific controller. Nonetheless, a non-exhaustive list of drive models known to use the Phison S9 is included below.
 
 Vendor | Model
 -- | --
