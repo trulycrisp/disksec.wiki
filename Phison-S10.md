@@ -1,4 +1,4 @@
-The Phison S10 or PS3110 is a SATA SSD controller first introduced in 2014, with production ending in approximately 2020. The S10 was considered a high-performance controller at the time, and generally used in higher-end premium drives.
+The Phison S10 or PS3110 is a SATA SSD controller first introduced in 2014, with production ending by approximately 2020. The S10 was largely intended as a successor to the earlier S8 controller, considered high-performance at the time it was generally used in higher-end premium drives.
 
 The S10 controller is believed to have the same security vulnerabilities as the later S11, detailed [here](https://trulycrisp.github.io/drivefirmware/phison_s11).
 
