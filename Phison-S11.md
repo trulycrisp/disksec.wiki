@@ -10,17 +10,28 @@ Vendor | Model
 -- | --
 Addlink | S22
 Apacer | AS340
+Apacer | AS450
 Corsair | Force LE200
+DEXP | M6
+Foxline | FLSSDX6SE
 Gigabyte | GP-GSTFS31
+Goodram | CL100
 Goodram | CX300
 Goodram | CX400
+Goodram | IRDM
+Goodram | S400U
 Inland | Professional
 KingMax | SMV
+KingSpec | P3
 Kingston | A400
 Kingston | Q500
 Kioxia | Exceria SATA
+Lite-On | MU3
+Lite-On | PH4
+Lite-On | PH6
 Maxtor | Z1
 MSI | S270
+OCZ | Trion 100
 Patriot | Burst
 Patriot | Burst Elite
 Patriot | Spark
@@ -29,9 +40,14 @@ PNY | CS2040
 PNY | CS900
 PNY | Elite
 Seagate | BarraCuda Q1
+Seagate | One Touch SSD
+Silicon Power | A56
 Silicon Power | A58
 Silicon Power | Bolt B75 Pro
 Silicon Power | S55
+Silicon Power | S60
+Smartbuy | Revival 2
+Smartbuy | S11T
 Team Group | CX2
 Team Group | GX1
 Team Group | L3 EVO
