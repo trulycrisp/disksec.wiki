@@ -32,6 +32,9 @@ Seagate | BarraCuda
 Seagate | Nytro 141
 Silicon Power | Slim S85
 Silicon Power | Velox V85
+Smartbuy | Firestone
+Smartbuy | Ignition 4
+Smartbuy | Revival
 Sony | SLW-M
 Zotac | Premium Edition
 
