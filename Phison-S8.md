@@ -5,8 +5,9 @@ The S8 controller is believed to have the same security vulnerabilities as the l
 The controller used can sometimes vary even between drives with the same model designation, as vendors can change controllers throughout a drive model's production; as such, external branding or model designation alone cannot definitively identify a drive as having a specific controller. Nonetheless, a non-exhaustive list of drive models known to use the Phison S8 is included below.
 
 Vendor | Model
+-- | --
 Apacer | AS510S
-Apacer | AS220 ProII
+Apacer | AS220 Pro II
 Corsair | Force LS
 Goodram | C40
 Green House | GH-SSD32C
