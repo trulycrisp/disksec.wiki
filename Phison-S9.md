@@ -1,4 +1,4 @@
-The Phison S9 or PS3110 is a SATA SSD controller first introduced in 2013, with production ending by approximately 2019. The S9 was commonly used in budget drives produced around the mid-2010s.
+The Phison S9 or PS3109 is a SATA SSD controller first introduced in 2013, with production ending by approximately 2019. The S9 was commonly used in budget drives produced around the mid-2010s.
 
 The S9 controller is believed to have the same security vulnerabilities as the later S11, detailed [here](https://trulycrisp.github.io/drivefirmware/phison_s11).
 
