@@ -1,4 +1,4 @@
-The Phison S12 or PS3112 is a SATA SSD controller first introduced in 2018, with production continuing today. It was intended as a high-performance controller for use in high-end drives, such as those marketed for enterprise or data-centre use. Due to decline of the high-end SATA SSD market around the time of release in the late-2010s this controller is rare, generally only found in niche enterprise drive models.
+The Phison S12 or PS3112 is a SATA SSD controller first introduced in 2018, with production continuing today. It was intended as a high-performance controller for use in high-end drives, such as those marketed for enterprise or data-centre use. Due to the high-end SSD market largely shifting from SATA to NVMe around the time of release in the late-2010s this controller is rare, generally only found in niche enterprise drive models.
 
 # Drive Models
 
