@@ -45,3 +45,11 @@ DiskSec performs the following checks for Phison S10 drives:
 ## System Info
 
 This check executes the VUC operation *system info*, which returns general information about the drive such as the firmware version and physical flash geometry.
+
+## Read Info Block
+
+This check attempts the VUC operation *read info block*, which reads a set of persistent configuration data from the drive, containing details such as the model name and serial number.
+
+## Read Firmware
+
+This check attempts the VUC operation *verify flash* to read the drive's firmware header, outputting the load address and size of each firmware section.
