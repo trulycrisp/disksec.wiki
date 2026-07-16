@@ -28,3 +28,15 @@ DiskSec performs the following checks for Phison S9 drives:
 ## System Info
 
 This check executes the VUC operation *system info*, which returns general information about the drive such as the firmware version and physical flash geometry.
+
+## Read Info Block
+
+This check attempts the VUC operation *read info block*, which reads a set of persistent configuration data from the drive, containing details such as the model name and serial number.
+
+## Read Firmware
+
+This check attempts the VUC operation *verify flash* to read the drive's firmware header, outputting the load address and size of each firmware section.
+
+## Read Memory
+
+This check attempts the VUC operation *read register* to read directly from controller memory. It does this by reading from memory address 0, a fixed address where an ARCompact vector table should always be located. It then parses the returned data, confirms it is a valid ARCompact vector table, and outputs success if so.
