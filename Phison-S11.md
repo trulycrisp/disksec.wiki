@@ -79,4 +79,4 @@ This check attempts the VUC operation *verify flash* to read the drive's firmwar
 
 ## Read Memory
 
-This check attempts to read memory directly from controller RAM. It does this by reading from memory address `0x5C0E0000`, a fixed address where an Xtensa exception vector should always be located. It then parses the returned data, confirms it is a valid Xtensa exception vector, and outputs success if so.
+This check attempts the VUC operation *read register* to read directly from controller memory. It does this by reading from memory address `0x5C0E0000`, a fixed address where an Xtensa exception vector should always be located. It then parses the returned data, confirms it is a valid Xtensa exception vector, and outputs success if so.
