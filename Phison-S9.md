@@ -35,7 +35,7 @@ This check attempts the VUC operation *read info block*, which reads a set of pe
 
 ## Read Firmware
 
-This check attempts the VUC operation *verify flash* to read the drive's firmware header, outputting the load address and size of each firmware section.
+This check attempts the VUC operation *verify flash* to read the drive's firmware header, displaying the size of each firmware section.
 
 ## Read Memory
 
