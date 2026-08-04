@@ -17,5 +17,5 @@ Phison | PS3112-S12 | 2018 to present | [Phison S12](Phison-S12)
 
 Vendor | Architecture | Manufactured | Page
 --|--|--|--
-Western Digital | Marvell | 2002 to present | [Western Digital Marvell](Western-Digital-Marvell)
+Western Digital | Marvell | 2004 to present | [Western Digital Marvell](Western-Digital-Marvell)
 Seagate | F3 | 2007 to present | [Seagate F3](Seagate-F3)
