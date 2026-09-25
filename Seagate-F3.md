@@ -6,13 +6,13 @@ In 2014 Seagate began introducing security features restricting Vendor Unique Co
 
 DiskSec performs the following checks on Seagate F3 drives:
 
-## Firmware Information
+## ID Page Firmware
 
-This check executes a VUC returning the firmware package version and build time. This check should always succeed, even for drive models with restricted VUC access.
+This check executes a vendor-specific variant of the ATA *IDENTIFY DEVICE* command called *ID Page*, which returns various information about the drive's firmware such as the package version and build time. This check should always succeed, even for drive models with restricted VUC access.
 
 ## Read System Area
 
-This check attempts to enumerate the drive's System Area (SA) modules (named *system files* in Seagate terminology), outputting the total number of modules on success.
+This check attempts to enumerate the drive's System Area (SA) modules (named *system files* in Seagate terminology), outputting the total number of modules and their total size on success.
 
 ## Read Memory
 
