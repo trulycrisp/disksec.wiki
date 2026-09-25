@@ -1,4 +1,4 @@
-The Phison E13 or PS5013 is a PCIe 3.0 NVMe controller first introduced in late 2019, andremaining in current production today. Common in budget NVMe drives, it can be found in drives sold under a wide variety of brand and model names.
+The Phison E13 or PS5013 is a PCIe 3.0 NVMe controller first introduced in late 2019, and remaining in current production today. Common in budget NVMe drives, it can be found in drives sold under a wide variety of brand and model names.
 
 # Drive Models
 
@@ -12,8 +12,8 @@ ASUS | TUF Gaming AS1000
 Crucial | P2
 DEXP | L3 PCIe
 Digma | Mega P3
-Foxline | FLSSDM80E13TCX5
-Foxline | FLSSDM80E13TCX5SE
+Foxline | X5
+Foxline | X5SE
 Gigabyte | GP-GSM2NE3
 Greenliant | ArmourDrive
 Inland | Professional QLC
@@ -23,10 +23,8 @@ MSI | M371
 MyDigitalSSD | SBXe
 Patriot | P300
 Patriot | PXD
-Phison | ESMPxxxGKB4C3-E13TS
-Phison | PM8256GPTCB4B8TF-E13T2A
 PNY | CS1030
-Rutronik | RUSM8TxxxP3SB-PE3KIE
+Goodram | PX500
 Sabrent | Rocket Nano Rugged
 Sabrent | Rocket NVMe 2242
 Seagate | BarraCuda Q5
