@@ -16,7 +16,7 @@ Foxline | X5
 Foxline | X5SE
 Gigabyte | GP-GSM2NE3
 Greenliant | ArmourDrive
-Inland | Professional QLC
+Inland | Professional
 Kingston | NV1
 MSI | M370
 MSI | M371
