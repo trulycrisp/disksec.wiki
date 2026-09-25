@@ -8,13 +8,17 @@ Standard consumer WD Marvell drives allow unsecured VUC access, up to and includ
 
 DiskSec performs the following checks for WD Marvell drives:
 
-## Native Information
+## Physical Parameters
 
-*Native information* is a VUC operation returning general information about the drive, such as the firmware version and manufacture date. This VUC should always succeed even for SED models with restricted VUC access.
+*Physical Parameters* is a table accessed through a VUC operation containing general information about the drive, such as the firmware version and manufacture date. This VUC should always succeed even for SED models with restricted VUC access.
 
 ## Read System Area
 
-The WD Marvell architecture System Area (SA) is structured like a file system, with SA modules referred to as files in WD's internal terminology, each identified by an integer ID. This check reads and parses file ID 1, the directory of all files in the SA. If successful, it outputs the total number of files.
+The WD Marvell architecture System Area (SA) is structured like a file system, with SA modules referred to as files in WD's internal terminology, each identified by an integer ID. This check reads and parses file ID 1, the directory of all files in the SA. If successful, it outputs the total number of files and their total size.
+
+## Read Flash
+
+Similar to the above *Read System Area* check, but for modules (*files*) in the drive's flash ROM instead of the SA. If successful, it outputs the total number of files and their total size.
 
 ## Read Memory
 
