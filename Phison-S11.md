@@ -1,6 +1,6 @@
 The Phison S11 or PS3111 is a SATA SSD controller first introduced in 2016, with production continuing today. It was intended largely as a successor to the S9/PS3109 controller. This controller is common in budget SATA SSDs and can be found in drives sold under a wide variety of brand and model names.
 
-The S11 controller has known security issues, including unrestricted access to sensitive Vendor Unique Commands (VUCs) and inadequate firmware signature verification. These vulnerabilities are further detailed [here](https://trulycrisp.github.io/drivefirmware/phison_s11).
+The S11 controller has known security issues, including unrestricted access to sensitive Vendor Unique Commands (VUCs) and inadequate firmware signature verification. Two major vulnerabilities are assigned [CVE-2026-82876](https://www.cve.org/CVERecord?id=CVE-2026-82876) and [CVE-2026-84696](https://www.cve.org/CVERecord?id=CVE-2026-84696), and are further detailed [here](https://trulycrisp.github.io/drivefirmware/phison_s11).
 
 # Drive Models
 
