@@ -1,5 +1,11 @@
 A list of supported drive architectures is included below:
 
+# NVMe
+
+Vendor | Architecture | Manufactured | Page
+--|--|--|--
+Phison | PS5013-E13 | 2019 to present | [Phison E13](Phison-E13)
+
 # SATA
 
 ## SSDs
